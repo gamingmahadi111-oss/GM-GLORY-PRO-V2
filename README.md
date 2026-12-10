@@ -1,2 +1,0 @@
-# GM-GLORY-PRO-V2
-GM GLORY PRO V2 Python Server
